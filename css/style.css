@@ -1,0 +1,52 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    width: 1180px;
+    margin: 0 auto;
+}
+
+#todo {
+    padding: 50px 0;
+}
+
+.main {
+    text-align: center;
+}
+
+h2, button {
+    width: 100%;
+    font-size: 32px;
+    padding: 10px 0;
+    background-color: rgb(241, 223, 66);
+    border-radius: 20px;
+    margin-bottom: 30px;
+    -webkit-border-radius: 20px;
+    -moz-border-radius: 20px;
+    -ms-border-radius: 20px;
+    -o-border-radius: 20px;
+}
+
+
+input {
+    width: 100%;
+    height: 60px;
+    padding: 0 20px;
+    margin-bottom: 20px;
+    font-size: 20px;
+    outline: none;
+}
+
+.list-head {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.list-book-data {
+    display: flex;
+    justify-content: space-between;
+}
